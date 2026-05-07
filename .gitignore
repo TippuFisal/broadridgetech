@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local settings (user-specific)
+.claude/
+
+# Logs
+*.log
+
+# OS / misc
+Thumbs.db
